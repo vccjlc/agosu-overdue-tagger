@@ -2,6 +2,8 @@
 
 At 11:00, I want my TickTick list to include the unfinished task due at 10:30 and leave out the one due at 14:00. This script keeps that view up to date with one tag, `overdue`.
 
+A simple filter for that tag in TickTick shows everything due by now, including tasks due earlier today, and hides anything scheduled for later.
+
 ## Setup
 
 Use Python 3.11 or newer. If your system lacks IANA time zones, run `python -m pip install tzdata`. Get a [TickTick Open API OAuth token](https://developer.ticktick.com/docs#/openapi) with `tasks:read` and `tasks:write`. Set `TICKTICK_ACCESS_TOKEN` in your environment. Keep the token out of files and command history.
